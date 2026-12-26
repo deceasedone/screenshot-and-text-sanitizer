@@ -1,0 +1,9 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Sanitizer.App/Sanitizer.App.csproj" />
+    <Project Path="src/Sanitizer.Core/Sanitizer.Core.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Sanitizer.Tests/Sanitizer.Tests.csproj" />
+  </Folder>
+</Solution>
